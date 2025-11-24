@@ -1,0 +1,31 @@
+header {
+    background-color: #0236a5;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  text-shadow: 5px 5px 10px black;
+}
+
+footer {
+  background-color: #0236a5;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  text-shadow: 5px 5px 10px black;
+}
+
+img {
+    height: 300px;
+    width: 650px;
+}
+
+.column {
+background-color: grey;
+color:black;
+margin: 10px;
+padding: 5px;
+border-radius: 10px;
+width: 200px;
+cursor: pointer;
+}
+
